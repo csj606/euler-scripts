@@ -2,10 +2,8 @@ package Problem_1;
 
 public class Factors {
     private static int sumOfSeqeunce(int ceiling, int n){
-        if(n > ceiling){
+        if(n >= ceiling){
             return 0;
-        }else if(n * 2 > ceiling - 1){
-            return n;
         }else{
             int seqNumber = (ceiling - 1)/n;
             return n * ((seqNumber) * (seqNumber + 1)/ 2);
